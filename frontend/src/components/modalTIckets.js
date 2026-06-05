@@ -58,9 +58,9 @@ export async function initModalTicket(refreshTickets) {
 
       document.getElementById("ticket-title").value = ticket.workspace;
       document.getElementById("ticket-desc").value = ticket.reason;
-      document.getElementById("ticket-prioridad").value = ticket.date;
-      document.getElementById("ticket-type").value = ticket.startHour;
-      modalTitle.textContent = "Update Reservation";
+      //document.getElementById("ticket-prioridad").value = ticket.date;
+      // document.getElementById("ticket-type").value = ticket.startHour;
+      modalTitle.textContent = "Updating Reservation";
       btnSubmit.textContent = "Update Reservation";
       statusSelect.value = ticket.status;
       showStatusByRole(user);

@@ -13,13 +13,13 @@ export function ticketTr(ticket) {
               </td>
               <td>
                 <div class="requester">
-                  <img src="../img/perfil.png" alt="">
+                  
                   <div class="name">${ticket.date}</div>
                 </div>
               </td>
               <td>
                 <div class="tech-wrap">
-                  <img src="../img/perfil.png" alt="">
+                  
                   <span class="badge badge-green">${ticket.startHour}</span>
                 </div>
               </td>

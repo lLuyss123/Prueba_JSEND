@@ -13,22 +13,23 @@ export function ticketCard(ticket) {
     return `<article class="ticket-card">
             <header class="card-header">
                 <span class="tag tag-red">Status: ${ticket.status}</span>
-                <span class="priority priority-urgent">Workspace: ${ticket.workspace}</span>
+                <span class="priority priority-urgent">ID: ${ticket.id}</span>
             </header>
 
-            <h3 class="card-title">${ticket.startHour}</h3>
-            <p class="card-cat">${ticket.endHour}</p>
+            <h3 class="card-title">${ticket.workspace}</h3>
+            <p class="card-cat">${ticket.reason}</p>
 
             <footer class="card-footer">
             <address class="requester">
                 
                 <p>
-                <strong class="req-name">${ticket.reason}</strong>
+                <span class="ticket-id">Inicio: ${ticket.startHour} - </span> 
+                <span class="ticket-id">Final: ${ticket.endHour}</span>
                 </p>
             </address>
             <div class="action-btns">
                 ${editButton}
-                <span class="ticket-id">tk${ticket.id}</span>
+                
             </div>
             </footer>
      </article>`
