@@ -90,14 +90,7 @@ Then open the URL displayed by Vite, typically:
 http://localhost:5173
 ```
 
-## Test Users
 
-| Role       | Email                                     | Password |
-| ---------- | ----------------------------------------- | -------- |
-| Admin      | [felipe@test.com](mailto:felipe@test.com) | 123      |
-| Technician | [luis@test.com](mailto:luis@test.com)     | 123      |
-| Client     | [mateo@test.com](mailto:mateo@test.com)   | 123      |
-| Technician | [daniel@test.com](mailto:daniel@test.com) | 123      |
 
 ## Main Routes
 
